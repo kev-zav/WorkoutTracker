@@ -1,5 +1,6 @@
 public class Workout {
 
+    private String date;
     private String workoutType;
     private String exercise;
     private String muscleGroup;
@@ -7,7 +8,8 @@ public class Workout {
     private int sets;
     private int weight;
 
-    public Workout(String workoutType, String exercise, String muscleGroup, int reps, int sets, int weight) {
+    public Workout(String date, String workoutType, String exercise, String muscleGroup, int reps, int sets, int weight) {
+        this.date = date;
         this.workoutType = workoutType;
         this.exercise = exercise;
         this.muscleGroup = muscleGroup;
@@ -16,6 +18,9 @@ public class Workout {
         this.weight = weight;
     }
 
+    public String getDate() {
+        return date;
+    }
     public String getWorkoutType() {
         return workoutType;
     }
